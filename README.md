@@ -1,6 +1,6 @@
 # Art Prompt Generator
 
-Welcome to the **Art Prompt Generator** — a tool designed by an art student, for fellow artists and creators. 
+Welcome to the **Art Prompt Generator** ; a tool designed by an art student, for fellow artists and creators. 
 This website lets users explore 6 creative genres and instantly receive unique prompts to spark imagination and inspire artwork.
 
 ## Features
@@ -13,7 +13,7 @@ This website lets users explore 6 creative genres and instantly receive unique p
 ## Why I Created It
 
 As an art student myself, I often found it hard to start drawing without a clear direction. 
-I created this tool to make the first step easier — and to support other students like me in staying inspired and consistent and overcome their art block.
+I created this tool to make the first step easier and to support other students like me in staying inspired and consistent and overcome their art block.
 
 ## Built With
 
